@@ -1,0 +1,41 @@
+- CLIMBING_GYM 테이블
+    - owner
+    - climbing_gym_id
+    - contact
+    - email_address
+    - climbing_gym_name
+    - climbing_gym_address
+    - climbing_gym_contact
+
+- DAILY_PASS_HISTORY
+    - climbing_gym_id
+    - username
+    - contact
+    - dailypass_contract
+    - privacy_contract
+    - submit_time
+    - signature
+
+- MEMBERSHIP_HISTORY
+    - climbing_gym_id
+    - username
+    - contact
+    - membership_name
+    - dailypass_contract
+    - privacy_contract
+    - signature
+    - submit_time
+
+- MEMBERSHIP
+    - climbing_gym_id
+    - membership_name
+    - update_date
+
+- VERIFIED_VIDEO
+    - climbing_gym_id
+    - setting_date
+    - boulder_grade
+    - boulder_name
+    - boulder_route_name
+    - filename
+    - upload_date
