@@ -1,0 +1,36 @@
+- 일일이용동의서 작성 페이지
+    - GET /{climbinggym_name}/daily/save-form
+    - POST /{climbinggym_name}/daily/save
+- 멤버쉽 신청 페이지
+    - GET /{climbinggym_name}/membership/save-form
+    - POST /{climbinggym_name}/membership/save
+- 완료 페이지
+    - GET /{climbinggym_name}/save
+- 검증영상 메인 페이지
+    - GET /verified-video/main
+    - GET /verified-video/main/search?{search_keyword}
+    - GET /verifeid-video/{climbing_gym}
+        - 클라이밍장 클릭시 발생
+- 암장별 검증영상 페이지
+    - GET /verified-video/{climbing_gym}
+    - GET /verified-video/{climbing_gym}/{video_id}
+        - 비디오에 대한 스트리밍 서비스 시작
+- 관리자 일일이용자 페이지
+    - GET /manage/{climbing_gym}/daily-user
+    - GET /manage/{climbing_gym}/daily-user/search?{search_keyowrd}
+    - GET /manage/{climbing_gym}/daily-user/show?{username}&{contact}
+- 관리자 멤버십 페이지
+    - GET /manage/{climbing_gym}/membership
+    - GET /manage/{climbing_gym}/membership/search?{search_keyowrd}
+    - GET /manage/{climbing_gym}/membership/show?{username}&{contact}
+- 관리자 커스터마이즈 페이지
+    - GET /manage/{climbing_gym}/customize
+    - POST /manage/{climbing_gym}/customize/save/text
+    - POST /manage/{climbing_gym}/customize/save/image
+- 검증영상 관리 페이지
+    - GET /manage/{climbing_gym}/verified-video
+    - POST /manage/{climbing_gym}/verified-video/post-update
+- 검증영상 업로드 페이지
+    - GET /manage/{climbing_gym}/verified-video/upload-form
+    - GET /manage/{climbing_gym}/verified-video/upload
+    - POST /manage/{climbing_gym}/verified-video/upload
