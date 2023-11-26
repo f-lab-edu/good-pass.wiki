@@ -8,6 +8,7 @@
     - climbing_gym_contact
 
 - DAILY_PASS_HISTORY
+    - daily_pass_id
     - climbing_gym_id
     - username
     - contact
