@@ -18,6 +18,7 @@
     - signature
 
 - MEMBERSHIP_HISTORY
+    - membership_history_id
     - climbing_gym_id
     - username
     - contact
